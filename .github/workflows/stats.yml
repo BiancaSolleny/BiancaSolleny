@@ -1,0 +1,32 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Generate profile statistics
+        uses: seijikohara/profile-cards-action@v1.17.15
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: BiancaSolleny
+          cards: overview,languages,contributions,momentum
+          output-dir: assets/stats
+          themes: light,dark
+          palette: orange
+          layout: split
+          language-limit: 8
+          commit: true
+          commit-message: "Atualizando estatisticas do perfil"
