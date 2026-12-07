@@ -3,7 +3,7 @@ Atualmente estudo Java, C# e desenvolvimento inicial para Web.
 
 ---
 
-## 🧰 Tecnologias & Ferramentas
+## Tecnologias & Ferramentas
 
 ### **Linguagens**
 - C  
@@ -17,7 +17,7 @@ Atualmente estudo Java, C# e desenvolvimento inicial para Web.
   
 ---
 
-## 📖 Áreas de estudo atuais
+## Áreas de estudo atuais
 - Programação orientada a objetos  
 - Estruturas de dados  
 - Algoritmos  
