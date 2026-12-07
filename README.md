@@ -1,5 +1,5 @@
 Estudante de **Ciência da Computação** na UFV, com interesse em desenvolvimento de software, lógica de programação e estruturas de dados.  
-Atualmente estudo C, C++, Python e desenvolvimento inicial para Web.
+Atualmente estudo Java, C# e desenvolvimento inicial para Web.
 
 ---
 
@@ -9,7 +9,7 @@ Atualmente estudo C, C++, Python e desenvolvimento inicial para Web.
 - C  
 - C++  
 - Python
-- C#
+- C# e Java (Em estudo)
 
 ### **Ferramentas**
 - Git & GitHub  
